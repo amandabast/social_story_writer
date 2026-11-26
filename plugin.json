@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "social-story-writer",
+  "version": "0.1.0",
+  "description": "Write, revise, and adapt autism-affirming social stories for slides and booklets.",
+  "author": {
+    "name": "Amanda Bast"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Social Story Writer",
+        "shortDescription": "Child-friendly social stories",
+        "longDescription": "Write, revise, and adapt autism-affirming social stories for slides and booklets.",
+        "developerName": "Amanda Bast",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "logo": "./assets/book.svg",
+        "composerIcon": "./assets/book.svg",
+        "defaultPrompt": [
+          "Write a short social story about visiting a new playground.",
+          "Help me revise a story I already wrote.",
+          "Adapt my story to exactly six AAC-friendly slides."
+        ]
+      }
+    }
+  }
+}
