@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "social-story-writer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Write, revise, and adapt autism-affirming social stories for slides and booklets.",
   "author": {
     "name": "Amanda Bast"
